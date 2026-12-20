@@ -62,9 +62,6 @@ echo "enable keyd"
 sudoLinkPath "$DOTFILES_DIR/keyd" "/etc/keyd"
 sudo systemctl enable keyd --now
 
-echo "link ly"
-sudoLinkPath "$DOTFILES_DIR/ly" "/etc/ly"
-
 #link fonts and rebuild font cache
 echo "Installing font..."
 FONT_SOURCE_DIR="$DOTFILES_DIR/fonts"
