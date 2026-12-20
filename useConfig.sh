@@ -20,7 +20,7 @@ linkPath() {
     ln -sb "$source" "$target"
     echo "Linked: $target -> $source"
 }
-
+:
 sudoLinkPath() {
     local source="$1"
     local target="$2"
@@ -54,7 +54,7 @@ linkPath "$DOTFILES_DIR/eza" "$CONFIG_TARGET/eza"
 linkPath "$DOTFILES_DIR/alacritty" "$CONFIG_TARGET/alacritty"
 linkPath "$DOTFILES_DIR/fastfetch" "$CONFIG_TARGET/fastfetch"
 linkPath "$DOTFILES_DIR/noctalia" "$CONFIG_TARGET/noctalia"
-linkPath "$DOTFILES_DIR/WiiCursor" "$HOME_DIR/.icons"
+#linkPath "$DOTFILES_DIR/WiiCursor" "$HOME_DIR/.icons"
 echo "Linked dotfiles"
 
 echo "enable keyd"
