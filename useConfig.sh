@@ -57,11 +57,6 @@ linkPath "$DOTFILES_DIR/noctalia" "$CONFIG_TARGET/noctalia"
 #linkPath "$DOTFILES_DIR/WiiCursor" "$HOME_DIR/.icons"
 echo "Linked dotfiles"
 
-echo "enable keyd"
-#Todo fix sudo
-sudoLinkPath "$DOTFILES_DIR/keyd" "/etc/keyd"
-sudo systemctl enable keyd --now
-
 #link fonts and rebuild font cache
 echo "Installing font..."
 FONT_SOURCE_DIR="$DOTFILES_DIR/fonts"
